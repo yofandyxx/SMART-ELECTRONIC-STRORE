@@ -1,0 +1,52 @@
+name: smart_electronic_store
+description: Smart Electronic Store System
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: ^2.3.0
+  path: ^1.8.3
+  intl: ^0.18.1
+  image_picker: ^1.0.4
+  fl_chart: ^0.63.0
+  pdf: ^3.10.4
+  printing: ^5.11.1
+  shared_preferences: ^2.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/image.jpg
+
+# Konfigurasi icon
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/logo/logoaplikasi.jpg"
+  min_sdk_android: 21
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/logo/logoaplikasi.jpg"
+  remove_alpha_ios: true
+  web:
+    generate: true
+    image_path: "assets/logo/logoaplikasi.jpg"
+    background_color: "#FFFFFF"
+    theme_color: "#1976D2"
+  windows:
+    generate: true
+    image_path: "assets/logo/logoaplikasi.jpg"
+    icon_size: 48
+  macos:
+    generate: true
+    image_path: "assets/logo/logoaplikasi.jpg"
